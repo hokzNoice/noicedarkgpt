@@ -1,0 +1,26 @@
+fabric-minecraft-client/
+│── build.gradle          # Configuration Gradle
+│── settings.gradle       # Configuration du workspace
+│── gradle.properties     # Propriétés Gradle
+│── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── darkgpt/
+│   │   │           ├── DarkGPTClient.java       # Point d'entrée principal
+│   │   │           ├── config/                 # Gestion des configs
+│   │   │           ├── features/               # Modules principaux
+│   │   │           │   ├── clicker/            # Auto-Clicker
+│   │   │           │   ├── esp/                # ESP (Entity Highlight)
+│   │   │           │   ├── combat/             # Combat (Killaura, Auto-Sword)
+│   │   │           │   ├── visuals/            # Visuels (Box, Tracers, etc.)
+│   │   │           │   └── macros/             # Macros (Auto-Repair, etc.)
+│   │   │           ├── mixins/                 # Modifications via Mixins
+│   │   │           │   ├── json/               # Fichiers Mixin JSON
+│   │   │           │   └── java/               # Implémentations Mixin
+│   │   │           └── utils/                 # Utilitaires (Math, Render, etc.)
+│   │   └── resources/
+│   │       ├── mixins.json                    # Configuration Mixin
+│   │       └── assets/darkgpt/               # Textures, shaders, etc.
+│   └── test/
+│

@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "com.darkgpt.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "client.MixinClientPlayerEntity",
+    "client.MixinGameRenderer",
+    "client.MixinEntityRenderDispatcher",
+    "client.MixinWorldRenderer",
+    "client.MixinKeyBinding",
+    "client.MixinHandledScreen"
+  ],
+  "client": [
+    "com.darkgpt.mixins.client.MixinClientPlayerEntity",
+    "com.darkgpt.mixins.client.MixinGameRenderer",
+    "com.darkgpt.mixins.client.MixinEntityRenderDispatcher",
+    "com.darkgpt.mixins.client.MixinWorldRenderer",
+    "com.darkgpt.mixins.client.MixinKeyBinding",
+    "com.darkgpt.mixins.client.MixinHandledScreen"
+  ],
+  "refmap": "darkgpt.refmap.json",
+  "export": {
+    "packages": ["com.darkgpt"]
+  }
+}
